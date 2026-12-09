@@ -4,17 +4,17 @@ This guide covers the preparation and checks for front lower control arm — 200
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BDFHYK_Civic_2006-2011_Front_Control_Arm_EN.pdf?v=1796783994)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Confirm 2006–2011 Civic 1.8L non-Si U.S. sedan or coupe.
+Confirm the manual applies to a 2006–2011 U.S. Honda Civic 1.8L non-Si sedan or coupe. Identify the arm and ball-joint flange fasteners in its diagram.
 
-## During installation
+## 2. Remove and install
 
-Use the PDF fastener diagram and complete pivot tightening at the specified loaded position.
+Support the suspension and keep the brake hose and ABS wiring clear of the work. Position the arm and start the fasteners by hand. Follow the PDF flange sequence and complete final pivot tightening with the suspension at the specified loaded position.
 
-## Verify the installation
+## 3. Verify the installation
 
-Arrange an alignment and inspect fastener seating.
+Check bushing and fastener seating on both sides. Arrange a wheel alignment before returning the car to regular service.
 
 **BDFHYK Technical Department**
 

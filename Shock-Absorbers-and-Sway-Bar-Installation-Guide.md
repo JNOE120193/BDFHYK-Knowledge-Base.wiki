@@ -4,17 +4,17 @@ This guide covers the preparation and checks for shock absorbers and sway bar in
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/Shock_Absorber_and_Balance_Bar_Installation_Manual.pdf?v=1796783995)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Identify damper and sway-bar hardware separately.
+Identify the shock mounts, sway-bar links and bushing locations separately. Compare the left and right hardware before disassembly.
 
-## During installation
+## 2. Remove and install
 
-Support the suspension and match each link, bushing and damper to its mounting position.
+Support the suspension and use the specified method for any spring load. Orient bushings and links according to the kit and follow the vehicle procedure for the final tightening position.
 
-## Verify the installation
+## 3. Verify the installation
 
-Check clearance through steering and suspension movement.
+Check both sides for clearance and confirm the bar and dampers do not touch wiring, hoses or adjacent parts through steering and suspension travel.
 
 **BDFHYK Technical Department**
 

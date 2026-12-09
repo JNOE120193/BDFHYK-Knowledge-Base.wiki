@@ -4,17 +4,17 @@ This guide covers the preparation and checks for radiator installation. Use the 
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/RADIATOR_INSTALLATION_GUIDE.pdf?v=1796783995)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Compare hose ports, mounts and cooler connections.
+Compare radiator dimensions, mounts, hose locations and any transmission cooler fittings. Identify the specified coolant and bleeding method.
 
-## During installation
+## 2. Remove and install
 
-Work with a cold system and refill and bleed using the vehicle procedure.
+Let the engine cool before opening the system. Transfer required mounts and shrouds, connect hoses and cooler lines where fitted, then refill and bleed by the vehicle procedure.
 
-## Verify the installation
+## 3. Verify the installation
 
-Check for leaks and stable coolant temperature.
+Monitor temperature and fan operation. Recheck coolant level once cold and look for leaks at hoses, drain and cooler connections.
 
 **BDFHYK Technical Department**
 

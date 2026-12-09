@@ -4,17 +4,17 @@ This guide covers the preparation and checks for wheel adapters and spacers inst
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/Wheel_Spacer_Installation_Manual.pdf?v=1796783995)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Confirm bolt pattern, center bore, offset and stud clearance.
+Confirm bolt pattern, center bore, stud engagement and clearance between the original studs and wheel pockets.
 
-## During installation
+## 2. Remove and install
 
-Check flush seating and follow the specified tightening sequence.
+Clean the hub and check that the spacer sits flush. Use the specified fasteners, torque method and tightening sequence. Confirm the wheel also seats flush on the adapter.
 
-## Verify the installation
+## 3. Verify the installation
 
-Check wheel clearance and follow the specified retorque interval.
+Check tire and wheel clearance and recheck torque at the interval specified in the manual. Stop if vibration or looseness develops.
 
 **BDFHYK Technical Department**
 

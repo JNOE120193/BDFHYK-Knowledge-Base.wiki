@@ -4,17 +4,17 @@ This guide covers the preparation and checks for brake caliper installation. Use
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Brake_Caliper_Installation_Guide.pdf?v=1796783994)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Match side, bracket and parking-brake design.
+Identify the affected side, bracket, hose fitting and parking-brake type. Confirm the correct fluid and any electronic service mode.
 
-## During installation
+## 2. Remove and install
 
-Follow the specified hydraulic bleeding procedure and keep friction surfaces clean.
+Support the caliper without hanging it from the hose. A qualified technician should connect the hydraulic line with the specified seals, keep the hose untwisted and bleed the system in the prescribed order.
 
-## Verify the installation
+## 3. Verify the installation
 
-Confirm a firm pedal and no leaks before moving the vehicle.
+With the vehicle stationary, confirm a firm pedal, dry fittings and free wheel rotation as applicable. Resolve a soft pedal or leak before moving the vehicle.
 
 **BDFHYK Technical Department**
 

@@ -4,17 +4,17 @@ This guide covers the preparation and checks for wheel hub bearing installation.
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Wheel_Hub_Bearing_Installation_Guide_English.pdf?v=1796783995)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Match hub pattern, bearing design and ABS connection.
+Match hub and bearing design, bolt pattern and ABS provisions. Confirm the correct axle nut and any one-time hardware.
 
-## During installation
+## 2. Remove and install
 
-Use the specified pressing or bolt-on method and axle-nut procedure.
+Follow the specified press or bolt-on method. Apply press load only where directed, route the sensor lead correctly and follow the axle-nut procedure.
 
-## Verify the installation
+## 3. Verify the installation
 
-Check rotation, play and ABS operation.
+Check smooth rotation, play and ABS warning status. Investigate noise or a damaged sensor lead before continued driving.
 
 **BDFHYK Technical Department**
 

@@ -4,17 +4,17 @@ This guide covers the preparation and checks for tow mirrors installation. Use t
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Tow_Mirror_Installation_Guide.pdf?v=1796783995)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Match door mounting and electrical options.
+Confirm left and right mounting, connector and the functions fitted to the truck. Verify any wiring adapter against the product instructions.
 
-## During installation
+## 2. Remove and install
 
-Support the mirror and route wiring along the original path.
+Support the mirror before releasing the fasteners. Seat its gasket evenly and route wiring away from the glass and trim clips.
 
-## Verify the installation
+## 3. Verify the installation
 
-Check adjustment and equipped functions.
+Test adjustment and each supported function before reinstalling trim. Check mirror stability and adjust the view before towing.
 
 **BDFHYK Technical Department**
 

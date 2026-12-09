@@ -4,17 +4,17 @@ This guide covers the preparation and checks for power window motor and regulato
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BDFHYK_Window_Regulator_Assembly_Installation_Guide.pdf?v=1796783995)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Match door position, connector and regulator design.
+Confirm the door position and compare the connector and mounting pattern. Check the switch and wiring if the old motor did not run.
 
-## During installation
+## 2. Remove and install
 
-Support the glass before releasing hardware and keep hands clear of moving parts.
+Support the glass independently before releasing the regulator. Keep fingers clear of guides and pinch points. Route wiring clear of the window path and position the glass in its guides before tightening.
 
-## Verify the installation
+## 3. Verify the installation
 
-Check travel and perform initialization if specified.
+Test travel, listen for binding and perform initialization if specified. Check that the glass seats evenly and the door trim clears it.
 
 **BDFHYK Technical Department**
 

@@ -4,17 +4,17 @@ This guide covers the preparation and checks for driveshaft installation. Use th
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Driveshaft_Installation_Guide.pdf?v=1796783995)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Match flange, length and joint configuration.
+Compare length, flange pattern, joint arrangement and center support. Photograph existing alignment marks and identify the required replacement hardware.
 
-## During installation
+## 2. Remove and install
 
-Support the shaft and preserve orientation marks where directed.
+Support the shaft before undoing fasteners. Preserve orientation where required and follow the specified flange and center-bearing installation sequence.
 
-## Verify the installation
+## 3. Verify the installation
 
-Check for contact and vibration.
+Confirm clearance from the exhaust, heat shields and nearby lines. Investigate speed-related vibration before continued driving.
 
 **BDFHYK Technical Department**
 

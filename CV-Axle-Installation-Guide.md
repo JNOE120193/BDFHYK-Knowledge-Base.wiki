@@ -4,17 +4,17 @@ This guide covers the preparation and checks for cv axle installation. Use the l
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_CV_Axle_Installation_Guide.pdf?v=1796783995)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Match spline count, shaft length and seal contact area.
+Compare inboard and outboard spline counts, seal surfaces, ABS provisions and retention hardware. Check whether the axle nut must be replaced.
 
-## During installation
+## 2. Remove and install
 
-Protect the transaxle seal and verify positive axle retention.
+Support the vehicle at approved lift points and protect the inboard seal during removal and insertion. Verify that the retaining feature engages, then tighten the axle nut using the specified method.
 
-## Verify the installation
+## 3. Verify the installation
 
-Check for leaks and abnormal vibration.
+Check the transaxle fluid level and seal area. Investigate clicking on turns or vibration under acceleration before releasing the vehicle.
 
 **BDFHYK Technical Department**
 

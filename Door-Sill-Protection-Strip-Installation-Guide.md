@@ -4,17 +4,17 @@ This guide covers the preparation and checks for door sill protection strip inst
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Door_Sill_Protection_Strip_Installation_Guide.pdf?v=1796783994)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Dry-fit each strip and check door clearance.
+Dry-fit each piece before removing its backing. Check orientation, panel contours and clearance as the door closes.
 
-## During installation
+## 2. Remove and install
 
-Clean and dry the sill and follow the adhesive preparation and cure instructions.
+Clean and dry the bonding surface using the product instructions. Align from a fixed edge, peel the backing gradually and press along the full strip without stretching it.
 
-## Verify the installation
+## 3. Verify the installation
 
-Close each door gently and inspect edge adhesion.
+Check edge adhesion and door clearance. Observe the specified cure time before washing or wetting the area.
 
 **BDFHYK Technical Department**
 

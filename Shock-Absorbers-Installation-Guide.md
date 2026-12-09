@@ -4,17 +4,17 @@ This guide covers the preparation and checks for shock absorbers installation. U
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/Shock_Absorber_Installation_Manual.pdf?v=1796783995)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Match mounts and any electronic damper connector.
+Compare extended and compressed dimensions, mounting type and any damper wiring. Identify whether a loaded spring is part of the assembly.
 
-## During installation
+## 2. Remove and install
 
-Support the suspension and follow the specified procedure for loaded springs.
+Support the suspension before releasing either mount. Use the prescribed spring-handling equipment where required. Refit brackets and wiring clips before final tightening.
 
-## Verify the installation
+## 3. Verify the installation
 
-Check mount seating and wiring clearance.
+Confirm both mounts are seated and inspect for interference. Investigate new knocks or abnormal ride height after installation.
 
 **BDFHYK Technical Department**
 

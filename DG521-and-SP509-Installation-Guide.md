@@ -29,6 +29,10 @@ One kit contains the full service quantity for a matching V8. For a matching V10
 3. **Replace the spark plugs.** Use the specified spark plug socket and hand tools. Compare each replacement with the removed plug and verify the required gap. Start each new plug by hand and use the tightening specification in the matching booklet. Stop if a plug binds, breaks, or shows thread damage.
 4. **Install the coils.** Seat each boot fully over its plug, tighten the retaining bolt to the specified torque, and reconnect the electrical connector until its lock engages. Restore the original harness routing.
 
+### Inspect each cylinder before moving on
+
+Keep each removed spark plug identified by cylinder. Compare its seat, thread and reach with the replacement. Check the boot and spring before seating the coil, and verify that the connector lock engages without pulling on the wiring. If oil or moisture is present in the well, correct its source before fitting the replacement.
+
 ### 4. Verify the installation
 
 Before starting, account for all tools, confirm that every connector is locked, and restore the battery connection as directed in your booklet. Follow the vehicle-specific idle relearn procedure where applicable. Check that the engine idles smoothly, then recheck for misfires or pending codes under the conditions that originally produced the symptom. If the check-engine light flashes or the engine shakes severely, stop the test and diagnose the fault before continuing.

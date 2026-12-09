@@ -4,17 +4,17 @@ This guide covers the preparation and checks for oil pump installation. Use the 
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Oil_Pump_Installation_Guide.pdf?v=1796783994)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Match pump drive, pickup and seals.
+Confirm whether pressure loss has been measured and compare the replacement pump drive, pickup connection and seals.
 
-## During installation
+## 2. Remove and install
 
-Clean the pickup path and prime by the specified procedure.
+Inspect the pickup and sealing surfaces, replace specified seals and prime the system using the applicable procedure. Follow the vehicle instructions for any timing components disturbed during access.
 
-## Verify the installation
+## 3. Verify the installation
 
-Confirm oil pressure immediately and shut down if pressure fails to build.
+Verify oil pressure as soon as the procedure calls for it. Shut down if pressure fails to build, then check priming, pickup sealing and oil level.
 
 **BDFHYK Technical Department**
 

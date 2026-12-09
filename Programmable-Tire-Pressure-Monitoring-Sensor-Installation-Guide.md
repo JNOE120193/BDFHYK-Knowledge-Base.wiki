@@ -4,17 +4,17 @@ This guide covers the preparation and checks for programmable tire pressure moni
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_TPMS_Sensor_Installation_Guide.pdf?v=1796783995)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Match sensor protocol and valve hardware.
+Confirm sensor frequency, protocol, valve design and whether the vehicle uses a stationary or drive relearn.
 
-## During installation
+## 2. Remove and install
 
-Program compatible sensors and use the specified vehicle relearn.
+Use compatible programming equipment and replace valve service hardware as specified. Keep tire equipment clear of the sensor during bead removal and installation.
 
-## Verify the installation
+## 3. Verify the installation
 
-Confirm all wheel IDs and readings register.
+Leak-check the valve, set cold pressure to the vehicle placard and confirm that all wheel positions report correctly after relearn.
 
 **BDFHYK Technical Department**
 

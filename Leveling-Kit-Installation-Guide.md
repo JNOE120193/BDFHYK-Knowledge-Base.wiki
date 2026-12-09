@@ -4,17 +4,17 @@ This guide covers the preparation and checks for leveling kit installation. Use 
 
 [Open the English installation manual](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/Leveling_Kit_Installation_Guide.pdf?v=1796783995)
 
-## Before installation
+## 1. Confirm fitment and prepare
 
-Match axle and suspension configuration.
+Confirm kit fitment by axle, suspension design and intended lift. Compare hardware against the parts list before lifting the vehicle.
 
-## During installation
+## 2. Remove and install
 
-Use the kit instructions to identify spacer orientation and the vehicle procedure to control spring load.
+Use the approved spring-load control method. Identify spacer orientation and keep brake hoses and sensor leads clear as the suspension is lowered and reassembled.
 
-## Verify the installation
+## 3. Verify the installation
 
-Check clearances and alignment.
+Check for contact at full steering lock and through available suspension travel. Have the alignment checked and follow any kit-specific inspection interval.
 
 **BDFHYK Technical Department**
 

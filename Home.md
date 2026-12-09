@@ -1,47 +1,76 @@
 # BDFHYK Product Installation Guides
 
-Find installation instructions for BDFHYK products, confirm which parts fit your vehicle, and check your work before the first drive.
+Find your product by category or search this page for the SKU on your packaging. Confirm that the guide matches your part and vehicle before starting. Use the vehicle-specific service information for tightening specifications and procedures that vary by application.
 
-## DG521 Ignition Coil and SP509 Spark Plug Kit
+## Ignition Coils and Spark Plugs
 
-**BDFHYK SKU:** `BDDLZ-BD-05-07560-CK`  
-**In the box:** 8 DG521-reference ignition coils with boots and 8 SP509 / HJFS24FP-reference spark plugs.
+| Kit | BDFHYK SKU | Installation information |
+| --- | --- | --- |
+| DG521 Ignition Coil and SP509 Spark Plug Kit | `BDDLZ-BD-05-07560-CK` | [Installation guide](https://github.com/JNOE120193/BDFHYK-Knowledge-Base/wiki/DG521-and-SP509-Installation-Guide) · [English PDF and vehicle index](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BDFHYK_BDDLZ-BD-05-07560-CK_English_Installation_Manuals_Expanded.pdf?v=1796783994#page=2) · [Official product page](https://bdfhyk.com/products/ignition-coils-dg521-and-iridium-spark-plug-sp509-set-of-8) |
 
-- [View this kit on the official BDFHYK store](https://bdfhyk.com/products/ignition-coils-dg521-and-iridium-spark-plug-sp509-set-of-8)
-- [Open the full English installation manual and vehicle index](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BDFHYK_BDDLZ-BD-05-07560-CK_English_Installation_Manuals_Expanded.pdf#page=2)
+## Engine and Cooling
 
-![BDFHYK DG521 ignition coils and SP509 spark plugs](https://bdfhyk.com/cdn/shop/files/bdfhyk_Ignition_Coil_Pack_and_Spark_Plugs_set-OS07560-CK.webp?v=1778580355&width=750)
+| Guide | English PDF |
+| --- | --- |
+| Oil Pump | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Oil_Pump_Installation_Guide.pdf?v=1796783994) |
+| Radiator | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/RADIATOR_INSTALLATION_GUIDE.pdf?v=1796783995) |
 
-### 1. Find the instructions for your vehicle
+## Starting, Charging and Power
 
-Use pages 2–3 of the manual to find your vehicle, model year, and engine. Confirm the installed cylinder head, spark plug reference, coil connector, mounting point, and boot geometry before taking anything apart.
+| Guide | English PDF |
+| --- | --- |
+| Starter Motor | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Starter_Motor_Installation_Guide_English.pdf?v=1796783995) |
+| Alternator | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Alternator_Installation_Guide.pdf?v=1796783995) |
+| Pure Sine Wave Inverter | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Pure_Sine_Wave_Inverter_Installation_Guide_English.pdf?v=1796783994) |
 
-This kit uses the later **12 mm SP509 / HJFS24FP-type spark plug design**. Some 2008 vehicles use an earlier design. Check the parts and the vehicle build information together, especially if the engine or cylinder heads have been replaced. Boot color alone cannot confirm fitment.
+## Brakes
 
-For an F-53 motorhome or F-59 commercial vehicle, use the original Ford chassis model year. The completed vehicle may have a different registration year. The manual does not include the 2010 F-53 chassis.
+| Guide | English PDF |
+| --- | --- |
+| Brake Caliper | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Brake_Caliper_Installation_Guide.pdf?v=1796783994) |
+| Brake Pads | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Brake_Pads_Installation_Guide.pdf?v=1796783995) |
 
-### 2. Confirm how many parts you need
+## Suspension and Wheels
 
-One kit contains the full service quantity for a matching V8. For a matching V10, use the kit for the positions identified by your service plan. Replacing all ten positions requires **two additional matching coils and two additional matching spark plugs**.
+| Guide | English PDF |
+| --- | --- |
+| Front Lower Control Arm — 2006–2011 Honda Civic 1.8L non-Si, U.S. sedan and coupe | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BDFHYK_Civic_2006-2011_Front_Control_Arm_EN.pdf?v=1796783994) |
+| Leveling Kit | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/Leveling_Kit_Installation_Guide.pdf?v=1796783995) |
+| Shock Absorbers | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/Shock_Absorber_Installation_Manual.pdf?v=1796783995) |
+| Shock Absorbers and Sway Bar | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/Shock_Absorber_and_Balance_Bar_Installation_Manual.pdf?v=1796783995) |
+| Wheel Hub Bearing | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Wheel_Hub_Bearing_Installation_Guide_English.pdf?v=1796783995) |
+| Wheel Adapters and Spacers | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/Wheel_Spacer_Installation_Manual.pdf?v=1796783995) |
+| Programmable Tire Pressure Monitoring Sensor (TPMS) | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_TPMS_Sensor_Installation_Guide.pdf?v=1796783995) |
 
-### 3. Prepare and replace the parts
+## Drivetrain
 
-1. **Prepare the vehicle.** Park on level ground, secure the vehicle, and record existing diagnostic codes before disconnecting power. Follow the selected booklet for the required engine temperature and battery isolation procedure.
-2. **Remove the coils.** Record the connector and harness routing. Release each connector by its housing, retain the original bolts, and lift the coils out. Clean debris from the wells while the old plugs are still installed. Investigate any oil, water, or carbon tracking before fitting new parts.
-3. **Replace the spark plugs.** Use the specified spark plug socket and hand tools. Compare each replacement with the removed plug and verify the required gap. Start each new plug by hand and use the tightening specification in the matching booklet. Stop if a plug binds, breaks, or shows thread damage.
-4. **Install the coils.** Seat each boot fully over its plug, tighten the retaining bolt to the specified torque, and reconnect the electrical connector until its lock engages. Restore the original harness routing.
+| Guide | English PDF |
+| --- | --- |
+| CV Axle | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_CV_Axle_Installation_Guide.pdf?v=1796783995) |
+| Driveshaft | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Driveshaft_Installation_Guide.pdf?v=1796783995) |
 
-### 4. Verify the installation
+## Climate Control
 
-Before starting, account for all tools, confirm that every connector is locked, and restore the battery connection as directed in your booklet. Follow the vehicle-specific idle relearn procedure where applicable. Check that the engine idles smoothly, then recheck for misfires or pending codes under the conditions that originally produced the symptom. If the check-engine light flashes or the engine shakes severely, stop the test and diagnose the fault before continuing.
+| Guide | English PDF |
+| --- | --- |
+| A/C Compressor | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_AC_Compressor_Installation_Guide.pdf?v=1796783994) |
 
-- [Ignition Coil Testing and Replacement](https://github.com/JNOE120193/BDFHYK-Knowledge-Base/blob/main/01%20Ignition%20System/1.3%20Ignition%20Coil%20Testing%20and%20Replacement.md)
-- [Browse the BDFHYK Technical Knowledge Base](https://github.com/JNOE120193/BDFHYK-Knowledge-Base)
+## Body and Truck Accessories
 
-For fitment or installation help, email us with the BDFHYK SKU, vehicle year, make, model, engine, and the part numbers or photos you can verify.
+| Guide | English PDF |
+| --- | --- |
+| Door Sill Protection Strip | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Door_Sill_Protection_Strip_Installation_Guide.pdf?v=1796783994) |
+| Power Window Motor and Regulator | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BDFHYK_Window_Regulator_Assembly_Installation_Guide.pdf?v=1796783995) |
+| Tow Mirrors | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Tow_Mirror_Installation_Guide.pdf?v=1796783994) |
+| Hard Tri-Fold Tonneau Cover | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BDFHYK_Hard_Tri-Fold_Tonneau_Cover_Installation_Guide_v2.pdf?v=1796783995) |
+
+## Product and installation support
+
+If you need help choosing a guide, send the product SKU and your vehicle’s year, make, model, and engine to our technical team.
 
 **BDFHYK Technical Department**
 
 - **Official website** [BDFHYK](https://bdfhyk.com/)
+- **Technical articles** [BDFHYK Automotive Technology Knowledge Base](https://github.com/JNOE120193/BDFHYK-Knowledge-Base)
 - **Social media** [Facebook](https://www.facebook.com/bdfhyk.official) · [Instagram](https://www.instagram.com/bdfhyk.official/) · [YouTube](https://www.youtube.com/@BDFHYK)
 - **Email** [service@bdfhyk.com](mailto:service@bdfhyk.com)

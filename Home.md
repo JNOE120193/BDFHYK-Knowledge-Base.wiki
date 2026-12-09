@@ -61,7 +61,7 @@ Find your product by category or search this page for the SKU on your packaging.
 | --- | --- |
 | Door Sill Protection Strip | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Door_Sill_Protection_Strip_Installation_Guide.pdf?v=1796783994) |
 | Power Window Motor and Regulator | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BDFHYK_Window_Regulator_Assembly_Installation_Guide.pdf?v=1796783995) |
-| Tow Mirrors | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Tow_Mirror_Installation_Guide.pdf?v=1796783994) |
+| Tow Mirrors | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BAFHYK_Tow_Mirror_Installation_Guide.pdf?v=1796783995) |
 | Hard Tri-Fold Tonneau Cover | [Open PDF](https://cdn.shopify.com/s/files/1/0936/6110/2355/files/BDFHYK_Hard_Tri-Fold_Tonneau_Cover_Installation_Guide_v2.pdf?v=1796783995) |
 
 ## Product and installation support
